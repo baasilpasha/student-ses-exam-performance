@@ -1,6 +1,6 @@
 ---
 title: "How Economic Resources Shape Educational Outcomes: SES Predictors of Exam Performance"
-description: "Ruby Ahlvin · Data Science Final Project<br>Partner Project by Nick Twum"
+description: "Baasil Pasha · Data Science Final Project"
 --- 
 
 ## Introduction
@@ -12,8 +12,6 @@ To explore this relationship, my project examines whether socioeconomic status p
 2. Does parental education alone meaningfully predict exam performance?
 3. Does a multi-factor SES model provide stronger predictive power than parental education alone? 
 4. Can a composite SES index summarize multiple SES components effectively?
-
-My partner’s project approaches similar questions using a machine-learning model. Instead of focusing solely on SES, his model examines how every variable in the dataset contributes to predicting exam scores. Together, our projects analyze the same dataset from complementary angles, with my project using traditional regression modeling to isolate SES effects, and my partner using machine-learning methods to compare the relative importance of multiple predictors. 
 
 To answer my research questions, I constructed three regression models. All three models looked at the outcome variable of Exam Score. Model 1 included Parental Education Level only, Model 2 incorporated multiple SES variables (Parental Education Level, Family Income, Access to Resources, and Internet Access), and Model 3 used a composite SES index created from the variables in Model 2. 
 
@@ -97,8 +95,6 @@ Figure 2 shows a scatterplot with a regression line of best fit to model the rel
 
 ## Conclusion
 This project examined whether different factors of socioeconomic status predict exam performance in high school students. Across all three regression models, SES proved to be a meaningful predictor of academic achievement. Model 1 showed that parental education alone was significant but a relatively weak predictor. Model 2 revealed that a multi-factor SES model offered the strongest predictive power, reinforcing the idea that SES is multidimensional. Model 3 applied a composite SES index to summarize multiple SES components into a single measure.  Although Model 3 was slightly less precise than the full multi-factor model, it still effectively captured the overall relationship between SES and exam performance. 
-
-These findings align with my partner’s machine learning analysis, which similarly found that SES variables, while not the strongest predictors in the dataset, meaningfully contribute to exam performance in combination with other factors. Together, our approaches highlight how traditional regression and machine learning modeling can complement each other in understanding the predictors of academic outcomes. 
 
 Several limitations should be considered when interpreting these results. First, because the dataset is observational, the analyses cannot establish causal relationships between SES variables and performance. In addition, the SES indicators were broad and most likely self-reported, which may introduce bias or reduce measurement accuracy. Exam Score also only captures one element of academic achievement, and may not be fully representative of students’ academic abilities or experiences. Finally, the origin and undocumented nature of the Kaggle dataset raise questions about the reliability and generalizability of the data and results. 
 
